@@ -1,0 +1,6 @@
+{
+  "name": "PranaSetu — Patient Case-Taking Platform",
+  "description": "Multilingual AI patient case-taking software with Vadodara specialist appointment booking, clinic directions, medication reminders, and daily vitals tracking.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
